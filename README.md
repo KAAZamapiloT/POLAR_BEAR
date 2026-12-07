@@ -1,20 +1,33 @@
-# POLAR_BEAR
- projecct forr software enginerring
+# PolarBear
 
+A 3D horror game developed in C++ using Unreal Engine 5.5 as an academic project to explore software engineering principles, object-oriented programming, and application development.
 
-GOALS:
+## Features
 
-ADDING A COMBAT SYSTEM 
-ADDING A LEVEL PROGRESSION SYSTEM
-ADDING A HEALTH AND DAMAGE REDUCTION SYSTEM
-ADDING A AI EMENY SYSTEM 
+- Inventory management and key-based door unlocking.
+- Interface-based object interaction.
+- Enemy AI with patrolling, detection, and pursuit.
+- Player hiding and damage systems.
 
+## Technical Focus
 
--> CREATING THESE THINGS SUCH THAT IT DOESNT REQUIRES ASSETS ACTS AS A INPUT RATHER THAN PART OF THE SYSTEM
+- Object-oriented programming.
+- Component-based design.
+- Separation of responsibilities.
+- Application state management.
+- Integration of multiple gameplay systems.
 
+## Getting Started
 
-INFORMATION ABOUT HOW CODE IS WRIITEN IN SOURCE FOLDER TXT FILES
+```bash
+git clone https://github.com/KAAZamapiloT/POLAR_BEAR.git
+```
 
--> see readme .txt on how to run
+Open `POLAR_BEAR.uproject` in Unreal Engine 5.5, rebuild the project modules if prompted, and run the game.
 
+## Development
+
+Developed in 2025 to explore software engineering principles through the development of an interactive application.
+
+See the [Development Log](Source/POLAR_BEAR/DEVLOG.txt) for implementation history.
 
